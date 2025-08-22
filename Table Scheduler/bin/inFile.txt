@@ -1,0 +1,74 @@
+1                                                      
+00021 3
+John Doe
+16 0104 1230 1300   5 0205 1515 1700  
+password1
+Calculus
+00011
+John Doe                                               
+0101 0420                                                   
+Lecture                                                  
+000110001                                         
+1209              
+John Doe       
+Calculus                      
+0600 0800                          
+Tutorial                                               
+000110002                                         
+1209
+John Doe 
+Calculus
+0700 0900
+DONECLASSTIMES
+Assignment 2
+000111002                          
+1209                        
+John Doe                        
+Calculus                       
+2300 2300                                               
+0.1    
+DONEASSIGNMENTS
+Calculus2
+00012
+John Doe                                               
+0101 0420                                                   
+Lecture                                                  
+000120001                                         
+1209              
+John Doe       
+Calculus2                      
+0600 0800                          
+Tutorial                                               
+000120002                                         
+1209                                           
+John Doe         
+Calculus2                   
+0700 0900                  
+DONECLASSTIMES
+Assignment 1                        
+000121002                          
+1209
+John Doe                        
+Calculus2                       
+2300 2300                                               
+0.1    
+DONEASSIGNMENTS
+DONECOURSES
+2       
+NOFOLLOWEDCOURSES
+Steve Doe                                                
+16 0104 1230 1300   5 0205 1515 1700                  
+password2
+Calc 3
+00021
+Steve Doe                                               
+0101 0420                                                   
+Lec
+000210001
+0102              
+Steve Doe       
+Calculus3
+0600 0800
+DONECLASSTIMES
+DONEASSIGNMENTS
+DONECOURSES

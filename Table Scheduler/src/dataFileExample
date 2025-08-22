@@ -1,0 +1,27 @@
+2                                                               # of users
+
+1                                                               ID#
+John Doe                                                        username
+password1                                                       password
+00021 3 00022 7 00023 4 00024 7 00025 1                         followed courses, with priorities for priorityList obj
+1230 1300                                                       studyTimes start/endTimes  24h    requires conversion & extraction   all names same = Study Time
+1515 1700,                                                                                           
+00011                                                            courseID#  9999 8      W userID                         ///////////////     COURSE         //////////////
+Calculus                                                         courseName
+David Howel                                                      creator name
+0101 0420                                                        startDate endDate      requires extraction
+00011001                                                         eventID     99998777  userCourseEvent    asgs/class     ///////////////     EVENT         //////////////      
+Lecture                                                          eventName
+David Howel                                                      creator name
+Calculus                                                         parent course name
+0600 0800                                                        start/endTimes  24h    requires conversion & extraction
+0                                                                double        total worth                                       classTimes have 0 weight, not prioritized
+0030                                                             alarm time before eventStart                            limited to times within same day
+
+00011002                                                         eventID     99998777  userCourseEvent    asgs/class     ///////////////     EVENT         //////////////      
+Assignment 1                                                     eventName
+David Howel                                                      creator name
+Calculus                                                         parent course name
+2300 2300                                                        start/endTimes  24h    requires conversion & extraction           due dates items have same start/end time
+0.1                                                              double        total worth 
+0600                                                             alarm time before eventStart                            limited to times within same day
